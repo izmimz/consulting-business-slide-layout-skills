@@ -76,7 +76,7 @@ Sketches only. Text in [brackets] is a placeholder and the colors are samples. D
 | ![Stacked bars with rule line](images/G21.png)<br>**G21** Stacked bars with rule line | ![Yearly columns with growth and split](images/G22.png)<br>**G22** Yearly columns with growth and split |
 | ![Mix bars with engagement panel](images/G23.png)<br>**G23** Mix bars with engagement panel |  |
 
-## Diagram (13)
+## Diagram (16)
 
 | | |
 |---|---|
@@ -86,9 +86,10 @@ Sketches only. Text in [brackets] is a placeholder and the colors are samples. D
 | ![Crisis case with recovery proof](images/D07.png)<br>**D07** Crisis case with recovery proof | ![Three-part framework](images/D08.png)<br>**D08** Three-part framework |
 | ![Filter funnel with must-haves](images/D09.png)<br>**D09** Filter funnel with must-haves | ![Decision gates flow](images/D10.png)<br>**D10** Decision gates flow |
 | ![Four themes around one core](images/D11.png)<br>**D11** Four themes around one core | ![Three group overlap with insights](images/D12.png)<br>**D12** Three group overlap with insights |
-| ![Project team structure](images/D13.png)<br>**D13** Project team structure |  |
+| ![Project team structure](images/D13.png)<br>**D13** Project team structure | ![Five points on an arc around one core](images/D14.png)<br>**D14** Five points on an arc around one core |
+| ![Five linked circles in a row](images/D15.png)<br>**D15** Five linked circles in a row | ![Three points around one core](images/D16.png)<br>**D16** Three points around one core |
 
-## Process (11)
+## Process (13)
 
 | | |
 |---|---|
@@ -97,7 +98,8 @@ Sketches only. Text in [brackets] is a placeholder and the colors are samples. D
 | ![History in four stages](images/P05.png)<br>**P05** History in four stages | ![Month columns with targets](images/P06.png)<br>**P06** Month columns with targets |
 | ![Plan with what, goal, when, where](images/P07.png)<br>**P07** Plan with what, goal, when, where | ![Workstream opener](images/P08.png)<br>**P08** Workstream opener |
 | ![Pipeline for two channels](images/P09.png)<br>**P09** Pipeline for two channels | ![Gantt roadmap](images/P10.png)<br>**P10** Gantt roadmap |
-| ![Four week sprint with gates](images/P11.png)<br>**P11** Four week sprint with gates |  |
+| ![Four week sprint with gates](images/P11.png)<br>**P11** Four week sprint with gates | ![Five steps up and down](images/P12.png)<br>**P12** Five steps up and down |
+| ![Ten steps in two rows](images/P13.png)<br>**P13** Ten steps in two rows |  |
 
 ## Ending (3)
 

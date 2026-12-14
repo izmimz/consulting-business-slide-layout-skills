@@ -8,6 +8,7 @@
 - [ ] No placeholder text left (anything in [square brackets])
 - [ ] No text cut off, overflowing or overlapping (look at a rendered picture, not only the code)
 - [ ] Text sizes and margins follow RULES.md
+- [ ] Colors: brand palette first; shades of one main color, one contrasting highlight, no rainbow (R10 to R15)
 - [ ] Every number has a source
 - [ ] Spelling and names are correct
 

@@ -120,7 +120,7 @@ To see them, open `examples/preview-<job>.html` in a browser.
 | G22 | Yearly columns with growth and split | Two totals over 3 years, each split into two sources |
 | G23 | Mix bars with engagement panel | Who drives the value, and how deeply people use it |
 
-## D = diagram (13)
+## D = diagram (16)
 
 | ID | Name | Use it when |
 |---|---|---|
@@ -137,8 +137,11 @@ To see them, open `examples/preview-<job>.html` in a browser.
 | D11 | Four themes around one core | A strategy with 4 workstreams that feed one product or goal |
 | D12 | Three group overlap with insights | Show how much 3 customer groups or products overlap |
 | D13 | Project team structure | Who leads and who delivers each workstream |
+| D14 | Five points on an arc around one core | Five parts that serve one central idea |
+| D15 | Five linked circles in a row | Five connected parts, read left to right |
+| D16 | Three points around one core | One central idea held up by three parts |
 
-## P = process (11)
+## P = process (13)
 
 | ID | Name | Use it when |
 |---|---|---|
@@ -153,6 +156,8 @@ To see them, open `examples/preview-<job>.html` in a browser.
 | P09 | Pipeline for two channels | 4 steps with tasks per channel |
 | P10 | Gantt roadmap | Activities across months |
 | P11 | Four week sprint with gates | First month plan with a finish test per week |
+| P12 | Five steps up and down | Five stages in order, with room for a short explanation each |
+| P13 | Ten steps in two rows | A long process of up to 10 steps that turns back on itself |
 
 ## E = ending (3)
 

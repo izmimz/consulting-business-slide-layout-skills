@@ -14,3 +14,5 @@ For decks a decision maker reads alone. Every content slide carries an action ti
 Selling something to a client? Use `client-pitch-slides`.
 
 The storyline guide is inspiration, not fixed steps: adapt it to the deck. Keep the honesty rules (no invented facts).
+
+Color: follow the brand color palette first; then shades of one main color, one contrasting highlight, never rainbow (`slide-layouts` `RULES.md` R10 to R15). This applies even when a reference slide is very colorful.

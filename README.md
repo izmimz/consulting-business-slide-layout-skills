@@ -9,7 +9,7 @@ Skills that help an AI assistant plan and design presentation slides (16:9):
 |---|---|---|
 | [consulting-slides](skills/consulting-slides/SKILL.md) | Decks people read on their own: reviews, business cases, strategy | Full-sentence action titles |
 | [client-pitch-slides](skills/client-pitch-slides/SKILL.md) | Sales pitches and proposals to a client | Short titles with a detail line |
-| [slide-layouts](SKILL.md) | The slide itself: structure, charts and 113 layouts | Follows the deck type |
+| [slide-layouts](SKILL.md) | The slide itself: structure, charts and 118 layouts | Follows the deck type |
 
 ## Examples
 Text in [brackets] is a placeholder, and the colors are only samples.
@@ -20,7 +20,7 @@ Text in [brackets] is a placeholder, and the colors are only samples.
 | ![Core and three pillars](images/D02.png)<br>**D02** Core and three pillars | ![Gantt roadmap](images/P10.png)<br>**P10** Gantt roadmap |
 | ![Team roles with client outputs](images/L16.png)<br>**L16** Team roles with what the client gets | ![Portfolio of three cases](images/L15.png)<br>**L15** Portfolio of three cases |
 
-**[See pictures of all 113 layouts](GALLERY.md)**
+**[See pictures of all 118 layouts](GALLERY.md)**
 
 ## Try it
 - "Use consulting-slides to plan a sales review for my management."
@@ -47,7 +47,7 @@ One thing stays fixed: it does not invent numbers, clients or results.
 Team and portfolio go at the back of a pitch. With no portfolio yet, leave it out.
 
 ## Layouts
-113 layouts in 9 groups.
+118 layouts in 9 groups.
 
 | Group | IDs | How many | For | Examples |
 |---|---|---|---|---|
@@ -57,8 +57,8 @@ Team and portfolio go at the back of a pitch. With no portfolio yet, leave it ou
 | Comparison | M01 to M16 | 16 | Choosing or contrasting | Two options, SWOT, personas, price tiers, competitor columns |
 | Table | T01 to T19 | 19 | Detail in rows and columns | Budget, action owners, KPI framework, checklist, monthly money plan |
 | Chart | G01 to G23 | 23 | Showing data | Bars with rate line, waterfall, scatter, forecast, dot grids, dashboard |
-| Diagram | D01 to D13 | 13 | How things connect | Core and pillars, swimlane, decision gates, filter funnel, case study |
-| Process | P01 to P11 | 11 | Order and time | Timeline, four-step plan, Gantt roadmap, four-week sprint |
+| Diagram | D01 to D16 | 16 | How things connect | Core and pillars, swimlane, decision gates, filter funnel, case study |
+| Process | P01 to P13 | 13 | Order and time | Timeline, four-step plan, Gantt roadmap, four-week sprint |
 | Ending | E01 to E03 | 3 | Closing slides | Decision and next steps, closing actions, end marker |
 
 See every layout with its use in [layouts/INDEX.md](layouts/INDEX.md). Each layout file lists every box with its position, size, text size and line limit.

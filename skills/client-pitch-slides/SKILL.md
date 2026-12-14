@@ -12,3 +12,5 @@ For winning a client. Short titles are fine; the detail sits in the line under t
 3. Build the slides with the `slide-layouts` skill: its `guides/fill-slide.md`, `layouts/`, `RULES.md` and `CHECKLIST.md`.
 
 The storyline guide is inspiration, not fixed steps: adapt it to the deck. Keep the honesty rules (no invented facts).
+
+Color: follow the brand color palette first; then shades of one main color, one contrasting highlight, never rainbow (`slide-layouts` `RULES.md` R10 to R15). This applies even when a reference slide is very colorful.

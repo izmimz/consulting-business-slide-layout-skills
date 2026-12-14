@@ -17,3 +17,11 @@ These rules always apply. The layouts are only inspiration: their positions and 
 ## Consistency
 - R8. All slides in one set use the same colors, fonts, margin and footer position.
 - R9. Numbers and facts need a source. Never invent them.
+
+## Color (consulting and sales pitch decks)
+- R10. Follow the brand color palette first (the client's brand, or yours). This comes before the rules below. The colors in the layout pictures are only examples.
+- R11. Base: one brand main color in different shades (dark to light), plus white and grey. Use the shades to color groups, steps or chart series.
+- R12. Highlight: one contrasting color, from the brand palette if it has one, only on the one thing to look at.
+- R13. No rainbow slides. Even if the brand has many colors, do not give each item a different hue. Also use position, numbers and labels, so shades are not the only way to tell items apart.
+- R14. Text must stay easy to read: dark text on light shades, white text on dark shades. Photos and logos may keep their own colors.
+- R15. No brand palette yet? Ask for it, or use one dark main color and one contrasting highlight.
