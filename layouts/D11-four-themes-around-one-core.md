@@ -15,13 +15,13 @@ Placeholder text in the preview is in [square brackets]. Follow `RULES.md`.
 | Title | title | 96, 112 | 1728 x 136 | 52 px | max 2 lines |
 | Theme head 1 | dark | 96, 280 | 440 x 60 | 30 px | max 1 line |
 | Theme actions 1 | text | 96, 352 | 440 x 268 | 22 px | max 8 lines |
-| Theme head 2 | dark | 560, 280 | 440 x 60 | 30 px | max 1 line |
-| Theme actions 2 | text | 560, 352 | 440 x 268 | 22 px | max 8 lines |
+| Theme head 2 | dark | 1384, 280 | 440 x 60 | 30 px | max 1 line |
+| Theme actions 2 | text | 1384, 352 | 440 x 268 | 22 px | max 8 lines |
 | Theme head 3 | dark | 96, 636 | 440 x 60 | 30 px | max 1 line |
 | Theme actions 3 | text | 96, 708 | 440 x 252 | 22 px | max 8 lines |
-| Theme head 4 | dark | 560, 636 | 440 x 60 | 30 px | max 1 line |
-| Theme actions 4 | text | 560, 708 | 440 x 252 | 22 px | max 8 lines |
-| Circles | drawn circles: 4 overlapping circles with theme names (22 px) and a core name (30 px) | 1104, 270 | 720 x 690 | - | - |
+| Theme head 4 | dark | 1384, 636 | 440 x 60 | 30 px | max 1 line |
+| Theme actions 4 | text | 1384, 708 | 440 x 252 | 22 px | max 8 lines |
+| Circles | drawn circles: 4 overlapping circles with theme names (22 px) and a core name (30 px) | 600, 270 | 720 x 690 | - | - |
 | Source | muted | 96, 978 | 1728 x 30 | 22 px | max 1 line |
 
 ## If the text is too long

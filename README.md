@@ -1,5 +1,7 @@
 # Consulting Business Slide Layout Skills
 
+![Consulting Business Slide Layout Skills: consulting, client pitch and layout skills for slides](images/cover.png)
+
 Skills that help an AI assistant plan and design presentation slides (16:9):
 **the story first, then the titles, then the slide.**
 
