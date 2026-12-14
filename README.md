@@ -1,22 +1,50 @@
 # Consulting Business Slide Layout Skills
 
-110 slide layouts (16:9) that an AI assistant can use as inspiration when it designs presentations.
-The assistant adapts a layout to your content and uses your own deck's colors and fonts.
+Skills that help an AI assistant plan and design presentation slides (16:9):
+**the story first, then the titles, then the slide.**
+
+| Skill | Use it for | Titles |
+|---|---|---|
+| [consulting-slides](skills/consulting-slides/SKILL.md) | Decks people read on their own: reviews, business cases, strategy | Full-sentence action titles |
+| [client-pitch-slides](skills/client-pitch-slides/SKILL.md) | Sales pitches and proposals to a client | Short titles with a detail line |
+| [slide-layouts](SKILL.md) | The slide itself: structure, charts and 110 layouts | Follows the deck type |
 
 ## Examples
-These are layout sketches. Text in [brackets] is a placeholder, and the colors are only samples.
+Text in [brackets] is a placeholder, and the colors are only samples.
 
 | | |
 |---|---|
-| ![Split cover with picture](images/C03.png)<br>**C03** Split cover with picture | ![Four principles](images/L04.png)<br>**L04** Four principles |
-| ![Four headline numbers](images/N03.png)<br>**N03** Four headline numbers | ![SWOT boxes](images/M04.png)<br>**M04** SWOT boxes |
-| ![Multi-channel scorecard](images/T05.png)<br>**T05** Multi-channel scorecard | ![Waterfall bridge](images/G14.png)<br>**G14** Waterfall bridge |
+| ![Waterfall bridge](images/G14.png)<br>**G14** Waterfall bridge | ![Multi-channel scorecard](images/T05.png)<br>**T05** Multi-channel scorecard |
 | ![Core and three pillars](images/D02.png)<br>**D02** Core and three pillars | ![Gantt roadmap](images/P10.png)<br>**P10** Gantt roadmap |
-| ![Closing with three actions](images/E02.png)<br>**E02** Closing with three actions |  |
+| ![Team roles with client outputs](images/L16.png)<br>**L16** Team roles with what the client gets | ![Portfolio of three cases](images/L15.png)<br>**L15** Portfolio of three cases |
 
 **[See pictures of all 110 layouts](GALLERY.md)**
 
-## What kinds of layouts are included
+## Try it
+- "Use consulting-slides to plan a sales review for my management."
+- "Use client-pitch-slides to plan a proposal for a new client."
+- "Use G14 to explain how revenue changed."
+
+## How it works
+1. You say who the deck is for and what they should decide.
+2. The assistant drafts the storyline and titles, and asks you to approve them.
+3. It picks a layout for each slide and adapts it to your content.
+4. It uses your deck's own colors and fonts.
+5. It checks the result: body text 22 px or larger, no overlapping boxes, numbers with a source.
+
+Storylines and layouts are **inspiration, not fixed templates**. The assistant can change them to fit.
+One thing stays fixed: it does not invent numbers, clients or results.
+
+## The two storylines
+| | Consulting | Client pitch |
+|---|---|---|
+| Starts with | The answer, or situation, problem, solution | The client's situation and goal |
+| Then | Proof, causes or options | Gaps, our plan, step by step |
+| Ends with | Recommendation and next steps | Price, team, past work, next steps |
+
+Team and portfolio go at the back of a pitch. With no portfolio yet, leave it out.
+
+## Layouts
 110 layouts in 9 groups.
 
 | Group | IDs | How many | For | Examples |
@@ -31,56 +59,39 @@ These are layout sketches. Text in [brackets] is a placeholder, and the colors a
 | Process | P01 to P11 | 11 | Order and time | Timeline, four-step plan, Gantt roadmap, four-week sprint |
 | Ending | E01 to E03 | 3 | Closing slides | Decision and next steps, closing actions, end marker |
 
-See every layout with its use in [layouts/INDEX.md](layouts/INDEX.md).
-
-## Two writing skills
-| Skill | For | Titles |
-|---|---|---|
-| [consulting-slides](skills/consulting-slides/SKILL.md) | Decks read by management | Full-sentence action titles |
-| [client-pitch-slides](skills/client-pitch-slides/SKILL.md) | Sales pitches and proposals | Short titles with a detail line |
-
-Both build their slides with these layouts and [Fill the slide](guides/fill-slide.md).
-
-They are written in our own words, drawing on public advice from Firm Learning, Slide Science, Proposify, HubSpot and Patrick Dang.
-
-## How it works
-1. You ask for slides, for example: "Make a 6-slide proposal for my new service."
-2. The assistant picks a job for each slide, then a layout.
-3. It adapts the layout to your content. A layout is inspiration, not a fixed template.
-4. It uses your deck's own colors and fonts.
-5. It checks readability: body text 22 px or larger, no overlapping boxes, numbers with a source.
-
-You can also ask by ID: "Use G14 to explain how revenue changed."
-
-Each layout file lists every box with its position, size, text size and line limit.
+See every layout with its use in [layouts/INDEX.md](layouts/INDEX.md). Each layout file lists every box with its position, size, text size and line limit.
 
 ## Install (Claude Code)
 ```bash
 git clone https://github.com/izmimz/consulting-business-slide-layout-skills ~/.claude/skills/slide-layouts
 ```
-To add the two writing skills:
 ```bash
 ln -s ~/.claude/skills/slide-layouts/skills/consulting-slides ~/.claude/skills/
+```
+```bash
 ln -s ~/.claude/skills/slide-layouts/skills/client-pitch-slides ~/.claude/skills/
 ```
-Then ask: "Use slide-layouts to make 3 slides about my project."
-
-On claude.ai: download this repository as a ZIP and upload it as a skill.
+To update later:
+```bash
+git -C ~/.claude/skills/slide-layouts pull
+```
+**On claude.ai:** download this repository as a ZIP and upload it as a skill. Zip each folder in `skills/` and upload those as well.
 
 ## What is inside
 | File or folder | What it is |
 |---|---|
-| `SKILL.md` | How the assistant uses the library |
+| `skills/` | The consulting and client pitch skills: storyline and titles |
+| `SKILL.md` | How the assistant uses the layouts |
+| `guides/fill-slide.md` | Choosing the proof, chart and structure |
 | `RULES.md` | Readability rules for every slide |
 | `CHECKLIST.md` | Quality check before showing slides |
-| `guides/` | How to fill a slide |
-| `skills/` | The consulting and client pitch writing skills |
-| `layouts/INDEX.md` | All layouts and their IDs |
-| `layouts/` | One file per layout: boxes, positions, limits |
+| `layouts/` | One file per layout, plus `INDEX.md` |
 | `examples/` | Preview pages. Download and open them in a browser |
-| `images/` | Example pictures for this page |
+| `images/` | Pictures of the layouts |
 | `references/` | Where you keep your own inspirations. They are not uploaded |
 
+## Credits
+The writing guides are in our own words, drawing on public advice from Firm Learning, Slide Science, Proposify, HubSpot and Patrick Dang.
 Borrow structure, and do not republish other people's work.
 
 ## Add your own layouts
