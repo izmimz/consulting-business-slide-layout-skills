@@ -71,10 +71,10 @@ To see them, open `examples/preview-<job>.html` in a browser.
 | T03 | Problems and evidence | List 4 problems with proof for each |
 | T04 | Pillar broken into workstreams | Show how one goal splits into work |
 | T05 | Multi-channel scorecard | Units (rows) against channels (columns) |
-| T06 | Monthly matrix with chart | Monthly trend plus which activity ran when |
+| T06 | Monthly matrix with chart | Monthly sales and target result, which campaigns ran, and the top item |
 | T07 | Actions with owners | Next steps with details and owner |
-| T08 | KPI framework columns | Targets under 3-4 pillars |
-| T09 | Eras table | Company or project history by topic |
+| T08 | KPI framework columns | Targets under 4 pillars, with a weight per pillar and per KPI |
+| T09 | Eras table | Company or project history in 3 eras, row by row |
 | T10 | Benchmark layers table | Compare how others are organised |
 | T11 | Model trade-off scorecard | Compare models on how they work and 3 criteria |
 | T12 | Checklist of precedents | Tick which cases meet which criteria |
@@ -91,7 +91,7 @@ To see them, open `examples/preview-<job>.html` in a browser.
 | ID | Name | Use it when |
 |---|---|---|
 | G01 | Five KPI mini charts | Before and now across 5 measures |
-| G02 | Stacked trend rows | 4 measures over the same periods |
+| G02 | Stacked trend rows | 4 measures over the same months, with every value shown |
 | G03 | Bars and rate line | Volume and rate month by month |
 | G04 | Channel bars with rate | Up to 6 channels with long names |
 | G05 | Three time series | Daily data with a repeating pattern |

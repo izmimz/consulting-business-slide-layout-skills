@@ -1,7 +1,7 @@
 # T06 - Monthly matrix with chart
 
 - Slide job: table
-- Use it when: Monthly trend plus which activity ran when
+- Use it when: Monthly sales and target result, which campaigns ran, and the top item
 - Size: 1920 x 1080 (16:9)
 - Idea from: ref-049 (structure only)
 - Preview: `examples/preview-table.html`
@@ -13,52 +13,60 @@ Placeholder text in the preview is in [square brackets]. Follow `RULES.md`.
 |---|---|---|---|---|---|
 | Label | kicker | 96, 72 | 1728 x 32 | 22 px | max 1 line |
 | Title | title | 96, 112 | 1728 x 136 | 52 px | max 2 lines |
-| Block title | mint | 96, 270 | 400 x 190 | 30 px | max 4 lines |
-| Monthly bars | chart, combo | 520, 270 | 1304 x 190 | - | - |
-| Head 1 | dark | 96, 476 | 396 x 48 | 22 px | max 1 line |
-| R1C1 | mint | 96, 528 | 396 x 70 | 22 px | max 1 line |
-| R2C1 | mint | 96, 602 | 396 x 70 | 22 px | max 1 line |
-| R3C1 | mint | 96, 676 | 396 x 70 | 22 px | max 1 line |
-| R4C1 | mint | 96, 750 | 396 x 70 | 22 px | max 1 line |
-| R5C1 | mint | 96, 824 | 396 x 70 | 22 px | max 1 line |
-| Head 2 | dark | 496, 476 | 213 x 48 | 22 px | max 1 line |
-| R1C2 | cell | 496, 528 | 213 x 70 | 22 px | max 1 line |
-| R2C2 | cell | 496, 602 | 213 x 70 | 22 px | max 1 line |
-| R3C2 | cell | 496, 676 | 213 x 70 | 22 px | max 1 line |
-| R4C2 | cell | 496, 750 | 213 x 70 | 22 px | max 1 line |
-| R5C2 | cell | 496, 824 | 213 x 70 | 22 px | max 1 line |
-| Head 3 | dark | 713, 476 | 213 x 48 | 22 px | max 1 line |
-| R1C3 | cell | 713, 528 | 213 x 70 | 22 px | max 1 line |
-| R2C3 | cell | 713, 602 | 213 x 70 | 22 px | max 1 line |
-| R3C3 | cell | 713, 676 | 213 x 70 | 22 px | max 1 line |
-| R4C3 | cell | 713, 750 | 213 x 70 | 22 px | max 1 line |
-| R5C3 | cell | 713, 824 | 213 x 70 | 22 px | max 1 line |
-| Head 4 | dark | 930, 476 | 213 x 48 | 22 px | max 1 line |
-| R1C4 | cell | 930, 528 | 213 x 70 | 22 px | max 1 line |
-| R2C4 | cell | 930, 602 | 213 x 70 | 22 px | max 1 line |
-| R3C4 | cell | 930, 676 | 213 x 70 | 22 px | max 1 line |
-| R4C4 | cell | 930, 750 | 213 x 70 | 22 px | max 1 line |
-| R5C4 | cell | 930, 824 | 213 x 70 | 22 px | max 1 line |
-| Head 5 | dark | 1147, 476 | 213 x 48 | 22 px | max 1 line |
-| R1C5 | cell | 1147, 528 | 213 x 70 | 22 px | max 1 line |
-| R2C5 | cell | 1147, 602 | 213 x 70 | 22 px | max 1 line |
-| R3C5 | cell | 1147, 676 | 213 x 70 | 22 px | max 1 line |
-| R4C5 | cell | 1147, 750 | 213 x 70 | 22 px | max 1 line |
-| R5C5 | cell | 1147, 824 | 213 x 70 | 22 px | max 1 line |
-| Head 6 | dark | 1364, 476 | 213 x 48 | 22 px | max 1 line |
-| R1C6 | cell | 1364, 528 | 213 x 70 | 22 px | max 1 line |
-| R2C6 | cell | 1364, 602 | 213 x 70 | 22 px | max 1 line |
-| R3C6 | cell | 1364, 676 | 213 x 70 | 22 px | max 1 line |
-| R4C6 | cell | 1364, 750 | 213 x 70 | 22 px | max 1 line |
-| R5C6 | cell | 1364, 824 | 213 x 70 | 22 px | max 1 line |
-| Head 7 | dark | 1581, 476 | 213 x 48 | 22 px | max 1 line |
-| R1C7 | cell | 1581, 528 | 213 x 70 | 22 px | max 1 line |
-| R2C7 | cell | 1581, 602 | 213 x 70 | 22 px | max 1 line |
-| R3C7 | cell | 1581, 676 | 213 x 70 | 22 px | max 1 line |
-| R4C7 | cell | 1581, 750 | 213 x 70 | 22 px | max 1 line |
-| R5C7 | cell | 1581, 824 | 213 x 70 | 22 px | max 1 line |
-| Summary | card | 96, 904 | 1728 x 56 | 22 px | max 1 line |
+| Legend | muted | 592, 252 | 1232 x 30 | 22 px | max 1 line |
+| Block title | mint | 96, 290 | 480 x 212 | 30 px | max 5 lines |
+| Monthly bars | 6 columns with value labels and a target line with percent labels (22 px) | 592, 290 | 1232 x 178 | - | - |
+| Month 1 | centered | 592, 472 | 192 x 30 | 22 px | max 1 line |
+| Month 2 | centered | 800, 472 | 192 x 30 | 22 px | max 1 line |
+| Month 3 | centered | 1008, 472 | 192 x 30 | 22 px | max 1 line |
+| Month 4 | centered | 1216, 472 | 192 x 30 | 22 px | max 1 line |
+| Month 5 | centered | 1424, 472 | 192 x 30 | 22 px | max 1 line |
+| Month 6 | centered | 1632, 472 | 192 x 30 | 22 px | max 1 line |
+| Group label | vert | 96, 516 | 52 x 374 | 22 px | max 12 lines |
+| Campaign 1 | card | 156, 516 | 244 x 86 | 22 px | max 2 lines |
+| Measure 10 | frame | 408, 516 | 168 x 42 | 22 px | max 1 line |
+| Measure 11 | frame | 408, 560 | 168 x 42 | 22 px | max 1 line |
+| Value 100 | frame | 592, 516 | 192 x 42 | 22 px | max 1 line |
+| Value 101 | frame | 592, 560 | 192 x 42 | 22 px | max 1 line |
+| Value 110 | frame | 800, 516 | 192 x 42 | 22 px | max 1 line |
+| Value 111 | frame | 800, 560 | 192 x 42 | 22 px | max 1 line |
+| Value 120 | frame | 1008, 516 | 192 x 42 | 22 px | max 1 line |
+| Value 121 | frame | 1008, 560 | 192 x 42 | 22 px | max 1 line |
+| Value 130 | frame | 1216, 516 | 192 x 42 | 22 px | max 1 line |
+| Value 131 | frame | 1216, 560 | 192 x 42 | 22 px | max 1 line |
+| Value 140 | frame | 1424, 516 | 192 x 42 | 22 px | max 1 line |
+| Value 141 | frame | 1424, 560 | 192 x 42 | 22 px | max 1 line |
+| Value 150 | frame | 1632, 516 | 192 x 42 | 22 px | max 1 line |
+| Value 151 | frame | 1632, 560 | 192 x 42 | 22 px | max 1 line |
+| Campaign 2 | card | 156, 612 | 244 x 86 | 22 px | max 2 lines |
+| Measure 20 | frame | 408, 612 | 168 x 42 | 22 px | max 1 line |
+| Measure 21 | frame | 408, 656 | 168 x 42 | 22 px | max 1 line |
+| Value 200 | frame | 592, 612 | 192 x 42 | 22 px | max 1 line |
+| Value 201 | frame | 592, 656 | 192 x 42 | 22 px | max 1 line |
+| Value 240 | frame | 1424, 612 | 192 x 42 | 22 px | max 1 line |
+| Value 241 | frame | 1424, 656 | 192 x 42 | 22 px | max 1 line |
+| Value 250 | frame | 1632, 612 | 192 x 42 | 22 px | max 1 line |
+| Value 251 | frame | 1632, 656 | 192 x 42 | 22 px | max 1 line |
+| Campaign 3 | card | 156, 708 | 244 x 86 | 22 px | max 2 lines |
+| Measure 30 | frame | 408, 708 | 168 x 42 | 22 px | max 1 line |
+| Measure 31 | frame | 408, 752 | 168 x 42 | 22 px | max 1 line |
+| Value 320 | frame | 1008, 708 | 192 x 42 | 22 px | max 1 line |
+| Value 321 | frame | 1008, 752 | 192 x 42 | 22 px | max 1 line |
+| Value 330 | frame | 1216, 708 | 192 x 42 | 22 px | max 1 line |
+| Value 331 | frame | 1216, 752 | 192 x 42 | 22 px | max 1 line |
+| Campaign 4 | card | 156, 804 | 244 x 86 | 22 px | max 2 lines |
+| Measure 40 | frame | 408, 804 | 168 x 42 | 22 px | max 1 line |
+| Measure 41 | frame | 408, 848 | 168 x 42 | 22 px | max 1 line |
+| Value 410 | frame | 800, 804 | 192 x 42 | 22 px | max 1 line |
+| Value 411 | frame | 800, 848 | 192 x 42 | 22 px | max 1 line |
+| Top label | mint | 96, 904 | 480 x 64 | 22 px | max 1 line |
+| Top item 1 | frame | 592, 904 | 192 x 64 | 22 px | max 1 line |
+| Top item 2 | frame | 800, 904 | 192 x 64 | 22 px | max 1 line |
+| Top item 3 | frame | 1008, 904 | 192 x 64 | 22 px | max 1 line |
+| Top item 4 | frame | 1216, 904 | 192 x 64 | 22 px | max 1 line |
+| Top item 5 | frame | 1424, 904 | 192 x 64 | 22 px | max 1 line |
+| Top item 6 | frame | 1632, 904 | 192 x 64 | 22 px | max 1 line |
 | Source | muted | 96, 978 | 1728 x 30 | 22 px | max 1 line |
 
 ## If the text is too long
-Shorten the text or split the slide.
+Show 3 campaigns, or drop the top item row.
