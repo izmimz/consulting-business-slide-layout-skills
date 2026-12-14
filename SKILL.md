@@ -1,9 +1,18 @@
 ---
 name: slide-layouts
-description: Presentation slide layout library (16:9) built from the owner's own inspiration collection. Use when designing, laying out or reviewing presentation slides or decks, or when the user asks to process new layout references.
+description: Presentation slide layout library (16:9) with a guide for filling a slide. Use when designing, laying out or reviewing presentation slides or decks, or when the user asks to process new layout references.
 ---
 
 # Slide Layouts
+
+Story first, then titles, then slide content, then layout.
+
+| The deck | Use for story and titles |
+|---|---|
+| Read by management: strategy, review, business case | `consulting-slides` skill |
+| Sells to a client: pitch or proposal | `client-pitch-slides` skill |
+
+This skill covers the slide itself: `guides/fill-slide.md` for proof, charts and structure, then the layouts. If the deck type is unclear, ask.
 
 For presentation slides, 16:9 (1920 x 1080). Not for social carousels.
 

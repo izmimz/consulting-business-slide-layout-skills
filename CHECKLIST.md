@@ -1,5 +1,9 @@
 # Check every slide set before showing it
 
+## Check 0: story
+- [ ] The slide titles, read in order, make one story (`consulting-slides` or `client-pitch-slides`)
+- [ ] Each title fits its deck type, and the slide backs it up
+
 ## Check 1: by the maker
 - [ ] No placeholder text left (anything in [square brackets])
 - [ ] No text cut off, overflowing or overlapping (look at a rendered picture, not only the code)

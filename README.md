@@ -33,6 +33,16 @@ These are layout sketches. Text in [brackets] is a placeholder, and the colors a
 
 See every layout with its use in [layouts/INDEX.md](layouts/INDEX.md).
 
+## Two writing skills
+| Skill | For | Titles |
+|---|---|---|
+| [consulting-slides](skills/consulting-slides/SKILL.md) | Decks read by management | Full-sentence action titles |
+| [client-pitch-slides](skills/client-pitch-slides/SKILL.md) | Sales pitches and proposals | Short titles with a detail line |
+
+Both build their slides with these layouts and [Fill the slide](guides/fill-slide.md).
+
+They are written in our own words, drawing on public advice from Firm Learning, Slide Science, Proposify, HubSpot and Patrick Dang.
+
 ## How it works
 1. You ask for slides, for example: "Make a 6-slide proposal for my new service."
 2. The assistant picks a job for each slide, then a layout.
@@ -48,6 +58,11 @@ Each layout file lists every box with its position, size, text size and line lim
 ```bash
 git clone https://github.com/izmimz/consulting-business-slide-layout-skills ~/.claude/skills/slide-layouts
 ```
+To add the two writing skills:
+```bash
+ln -s ~/.claude/skills/slide-layouts/skills/consulting-slides ~/.claude/skills/
+ln -s ~/.claude/skills/slide-layouts/skills/client-pitch-slides ~/.claude/skills/
+```
 Then ask: "Use slide-layouts to make 3 slides about my project."
 
 On claude.ai: download this repository as a ZIP and upload it as a skill.
@@ -58,6 +73,8 @@ On claude.ai: download this repository as a ZIP and upload it as a skill.
 | `SKILL.md` | How the assistant uses the library |
 | `RULES.md` | Readability rules for every slide |
 | `CHECKLIST.md` | Quality check before showing slides |
+| `guides/` | How to fill a slide |
+| `skills/` | The consulting and client pitch writing skills |
 | `layouts/INDEX.md` | All layouts and their IDs |
 | `layouts/` | One file per layout: boxes, positions, limits |
 | `examples/` | Preview pages. Download and open them in a browser |
