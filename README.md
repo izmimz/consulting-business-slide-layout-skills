@@ -9,7 +9,7 @@ Skills that help an AI assistant plan and design presentation slides (16:9):
 |---|---|---|
 | [consulting-slides](skills/consulting-slides/SKILL.md) | Decks people read on their own: reviews, business cases, strategy | Full-sentence action titles |
 | [client-pitch-slides](skills/client-pitch-slides/SKILL.md) | Sales pitches and proposals to a client | Short titles with a detail line |
-| [slide-layouts](SKILL.md) | The slide itself: structure, charts and 110 layouts | Follows the deck type |
+| [slide-layouts](SKILL.md) | The slide itself: structure, charts and 113 layouts | Follows the deck type |
 
 ## Examples
 Text in [brackets] is a placeholder, and the colors are only samples.
@@ -20,7 +20,7 @@ Text in [brackets] is a placeholder, and the colors are only samples.
 | ![Core and three pillars](images/D02.png)<br>**D02** Core and three pillars | ![Gantt roadmap](images/P10.png)<br>**P10** Gantt roadmap |
 | ![Team roles with client outputs](images/L16.png)<br>**L16** Team roles with what the client gets | ![Portfolio of three cases](images/L15.png)<br>**L15** Portfolio of three cases |
 
-**[See pictures of all 110 layouts](GALLERY.md)**
+**[See pictures of all 113 layouts](GALLERY.md)**
 
 ## Try it
 - "Use consulting-slides to plan a sales review for my management."
@@ -47,11 +47,11 @@ One thing stays fixed: it does not invent numbers, clients or results.
 Team and portfolio go at the back of a pitch. With no portfolio yet, leave it out.
 
 ## Layouts
-110 layouts in 9 groups.
+113 layouts in 9 groups.
 
 | Group | IDs | How many | For | Examples |
 |---|---|---|---|---|
-| Cover | C01 to C03 | 3 | Opening and chapter slides | Cover with side band, split cover with picture, chapter divider |
+| Cover | C01 to C06 | 6 | Opening and chapter slides | Cover with side band, split cover with picture, chapter divider |
 | List | L01 to L16 | 16 | Agendas and short lists | Table of contents, four principles, questions and answers, numbered actions |
 | Numbers | N01 to N06 | 6 | Slides where the number is the message | One hero number, four headline results, funnel scorecard |
 | Comparison | M01 to M16 | 16 | Choosing or contrasting | Two options, SWOT, personas, price tiers, competitor columns |
@@ -93,6 +93,7 @@ git -C ~/.claude/skills/slide-layouts pull
 | `references/` | Where you keep your own inspirations. They are not uploaded |
 
 ## Credits
+Cover photos are from Unsplash and have their own license: see [images/stock/CREDITS.md](images/stock/CREDITS.md).
 The writing guides are in our own words, drawing on public advice from Firm Learning, Slide Science, Proposify, HubSpot and Patrick Dang.
 Borrow structure, and do not republish other people's work.
 

@@ -4,13 +4,16 @@ Each layout has a short ID, so you can say "use C01, then L02".
 File name: `layouts/<ID>-short-name.md`. IDs are never reused.
 To see them, open `examples/preview-<job>.html` in a browser.
 
-## C = cover (3)
+## C = cover (6)
 
 | ID | Name | Use it when |
 |---|---|---|
 | C01 | Cover with side band | Opening slide |
 | C02 | Chapter divider | Start of a new chapter |
 | C03 | Split cover with picture | Opening slide of a proposal |
+| C04 | Full photo cover | Cover for a report or formal proposal, with a photo behind |
+| C05 | Chapter divider over photo | Open a chapter, with a faded photo behind |
+| C06 | Solid color cover with accent bar | Simple cover for a case study, analysis or internal review |
 
 ## L = list (16)
 

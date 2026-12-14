@@ -2,12 +2,13 @@
 
 Sketches only. Text in [brackets] is a placeholder and the colors are samples. Details of each layout are in `layouts/`.
 
-## Cover (3)
+## Cover (6)
 
 | | |
 |---|---|
 | ![Cover with side band](images/C01.png)<br>**C01** Cover with side band | ![Chapter divider](images/C02.png)<br>**C02** Chapter divider |
-| ![Split cover with picture](images/C03.png)<br>**C03** Split cover with picture |  |
+| ![Split cover with picture](images/C03.png)<br>**C03** Split cover with picture | ![Full photo cover](images/C04.png)<br>**C04** Full photo cover |
+| ![Chapter divider over photo](images/C05.png)<br>**C05** Chapter divider over photo | ![Solid color cover with accent bar](images/C06.png)<br>**C06** Solid color cover with accent bar |
 
 ## List (16)
 

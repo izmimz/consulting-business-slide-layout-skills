@@ -16,7 +16,7 @@ Use what the deal needs. Small deals skip parts.
 
 | Part | Slides | What it answers | Layouts |
 |---|---|---|---|
-| Opening | Cover with client name and campaign line; contents | Is this made for us? | C01, C03, L10 |
+| Opening | Cover with client name and campaign line; contents | Is this made for us? | C01, C03, C04, L10 |
 | Summary | What we do each period and the target; money and result | What is the deal, in two slides? | P06, G03 |
 | Where you are | Today against goal; competitors; gaps with our fix and timing | Do you understand us? | M06, M07, T14 |
 | Our solution | Big picture in 3 to 4 steps; channels compared; who we sell to | How will it work? | P03, M01, M09 |
