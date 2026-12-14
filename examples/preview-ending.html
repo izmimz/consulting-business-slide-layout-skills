@@ -1,0 +1,29 @@
+<!doctype html><meta charset="utf-8"><title>Layouts: ending</title><style>body{margin:0;background:#94A3B8;font-family:Helvetica,Arial,sans-serif;display:flex;flex-wrap:wrap;gap:20px;padding:20px}
+h1{width:100%;margin:0;color:#14213D;font-size:22px}
+.wrap{width:768px;height:432px}
+.s{width:1920px;height:1080px;background:#fff;position:relative;transform:scale(.4);transform-origin:0 0;overflow:hidden}
+.b{position:absolute;box-sizing:border-box;line-height:1.3;color:#14213D;overflow:hidden}
+.title{font-weight:700}.kicker{font-weight:700;color:#0F766E}.muted{color:#64748B}.text{}
+.head{font-weight:700;border-bottom:3px solid #14213D}
+.card{background:#F1F5F9;padding:12px 16px}.cell{border-bottom:1px solid #CBD5E1;padding:8px 16px}
+.dark{background:#14213D;color:#fff;font-weight:700;padding:6px 16px}
+.teal{background:#0F766E;color:#fff;font-weight:700;padding:6px 16px}
+.vert{background:#CCFBF1;font-weight:700;writing-mode:vertical-rl;transform:rotate(180deg);display:flex;align-items:center;justify-content:center}
+.mint{background:#CCFBF1;font-weight:700;padding:8px 16px}
+.outline{border:2px dashed #64748B;padding:14px 18px}
+.media{background:repeating-linear-gradient(45deg,#E2E8F0 0 14px,#F1F5F9 14px 28px);color:#64748B;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px}
+.chev,.chevon{background:#14213D;color:#fff;font-weight:700;padding:8px 30px;display:flex;align-items:center;justify-content:center;text-align:center;clip-path:polygon(0 0,calc(100% - 24px) 0,100% 50%,calc(100% - 24px) 100%,0 100%,18px 50%)}
+.chevon{background:#0F766E}
+.line{background:#14213D}.dot{background:#0F766E;border-radius:50%}
+.circle,.circleon{background:#14213D;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700}
+.circleon{background:#0F766E}
+.diamond{background:#CCFBF1;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700}
+.tag{border:3px solid #14213D;border-radius:12px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;padding:4px 12px}
+.white{background:#fff;border:2px dashed #64748B;padding:14px 16px}
+.diamondw{background:#fff;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700}
+.bg{background:#F1F5F9}.bgdark{background:#14213D}.bgteal{background:#0F766E}
+.light{color:#fff;font-weight:700}
+.id{position:absolute;right:16px;bottom:8px;font-size:24px;color:#94A3B8}</style><h1>ending: 2 layouts</h1>
+<div class="wrap"><div class="s" data-id="E02"><div class="b bgdark" data-n="Background" style="left:0px;top:0px;width:1920px;height:1080px;font-size:22px"></div><div class="b light" data-n="Team" style="left:96px;top:72px;width:900px;height:40px;font-size:22px">[Team or company name]</div><div class="b light" data-n="Title" style="left:96px;top:250px;width:1728px;height:140px;font-size:52px">[Ready to start?]</div><div class="b light" data-n="Tagline" style="left:96px;top:400px;width:1728px;height:60px;font-size:30px">[One sentence that sums up the offer]</div><div class="b card" data-n="Action 1" style="left:96px;top:500px;width:560px;height:300px;font-size:30px"><b>01</b><br><br>[Action name]<br>[What to confirm or do]</div><div class="b card" data-n="Action 2" style="left:680px;top:500px;width:560px;height:300px;font-size:30px"><b>02</b><br><br>[Action name]<br>[What to confirm or do]</div><div class="b card" data-n="Action 3" style="left:1264px;top:500px;width:560px;height:300px;font-size:30px"><b>03</b><br><br>[Action name]<br>[What to confirm or do]</div><div class="b teal" data-n="Contact" style="left:96px;top:860px;width:560px;height:56px;font-size:22px">[Contact or link]</div><div class="id">E02</div></div></div>
+<div class="wrap"><div class="s" data-id="E03"><div class="b bgdark" data-n="Background" style="left:0px;top:0px;width:1920px;height:1080px;font-size:22px"></div><div class="b light" data-n="Team" style="left:96px;top:72px;width:900px;height:40px;font-size:22px">[Team or company name]</div><div class="b light" data-n="Title" style="left:96px;top:460px;width:1728px;height:100px;font-size:52px">[End of main presentation]</div><div class="b light" data-n="Note" style="left:96px;top:940px;width:1728px;height:40px;font-size:22px">[What follows]</div><div class="id">E03</div></div></div>
+<script>window.bad=[...document.querySelectorAll('.b')].filter(e=>e.textContent&&!e.querySelector('svg')&&(e.scrollHeight>e.clientHeight+2||e.scrollWidth>e.clientWidth+2)).map(e=>e.closest('.s').dataset.id+' '+e.dataset.n);</script>

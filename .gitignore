@@ -1,0 +1,4 @@
+# Other people's material stays private: never upload it
+references/**
+!references/_template.md
+.DS_Store
