@@ -1,6 +1,6 @@
 # Consulting Business Slide Layout Skills
 
-106 slide layouts (16:9) that an AI assistant can use as inspiration when it designs presentations.
+110 slide layouts (16:9) that an AI assistant can use as inspiration when it designs presentations.
 The assistant adapts a layout to your content and uses your own deck's colors and fonts.
 
 ## Examples
@@ -14,20 +14,20 @@ These are layout sketches. Text in [brackets] is a placeholder, and the colors a
 | ![Core and three pillars](images/D02.png)<br>**D02** Core and three pillars | ![Gantt roadmap](images/P10.png)<br>**P10** Gantt roadmap |
 | ![Closing with three actions](images/E02.png)<br>**E02** Closing with three actions |  |
 
-**[See pictures of all 106 layouts](GALLERY.md)**
+**[See pictures of all 110 layouts](GALLERY.md)**
 
 ## What kinds of layouts are included
-106 layouts in 9 groups.
+110 layouts in 9 groups.
 
 | Group | IDs | How many | For | Examples |
 |---|---|---|---|---|
 | Cover | C01 to C03 | 3 | Opening and chapter slides | Cover with side band, split cover with picture, chapter divider |
-| List | L01 to L13 | 13 | Agendas and short lists | Table of contents, four principles, questions and answers, numbered actions |
+| List | L01 to L16 | 16 | Agendas and short lists | Table of contents, four principles, questions and answers, numbered actions |
 | Numbers | N01 to N06 | 6 | Slides where the number is the message | One hero number, four headline results, funnel scorecard |
 | Comparison | M01 to M16 | 16 | Choosing or contrasting | Two options, SWOT, personas, price tiers, competitor columns |
 | Table | T01 to T19 | 19 | Detail in rows and columns | Budget, action owners, KPI framework, checklist, monthly money plan |
 | Chart | G01 to G23 | 23 | Showing data | Bars with rate line, waterfall, scatter, forecast, dot grids, dashboard |
-| Diagram | D01 to D12 | 12 | How things connect | Core and pillars, swimlane, decision gates, filter funnel, case study |
+| Diagram | D01 to D13 | 13 | How things connect | Core and pillars, swimlane, decision gates, filter funnel, case study |
 | Process | P01 to P11 | 11 | Order and time | Timeline, four-step plan, Gantt roadmap, four-week sprint |
 | Ending | E01 to E03 | 3 | Closing slides | Decision and next steps, closing actions, end marker |
 

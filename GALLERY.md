@@ -9,7 +9,7 @@ Sketches only. Text in [brackets] is a placeholder and the colors are samples. D
 | ![Cover with side band](images/C01.png)<br>**C01** Cover with side band | ![Chapter divider](images/C02.png)<br>**C02** Chapter divider |
 | ![Split cover with picture](images/C03.png)<br>**C03** Split cover with picture |  |
 
-## List (13)
+## List (16)
 
 | | |
 |---|---|
@@ -19,7 +19,8 @@ Sketches only. Text in [brackets] is a placeholder and the colors are samples. D
 | ![Simple agenda with page numbers](images/L07.png)<br>**L07** Simple agenda with page numbers | ![Agenda with current chapter highlighted](images/L08.png)<br>**L08** Agenda with current chapter highlighted |
 | ![Questions and answers](images/L09.png)<br>**L09** Questions and answers | ![Contents with previews](images/L10.png)<br>**L10** Contents with previews |
 | ![Numbered actions with owners](images/L11.png)<br>**L11** Numbered actions with owners | ![User quotes with photos](images/L12.png)<br>**L12** User quotes with photos |
-| ![Six icons with labels](images/L13.png)<br>**L13** Six icons with labels |  |
+| ![Six icons with labels](images/L13.png)<br>**L13** Six icons with labels | ![Team profile cards](images/L14.png)<br>**L14** Team profile cards |
+| ![Portfolio of three cases](images/L15.png)<br>**L15** Portfolio of three cases | ![Team roles with client outputs](images/L16.png)<br>**L16** Team roles with client outputs |
 
 ## Numbers (6)
 
@@ -74,7 +75,7 @@ Sketches only. Text in [brackets] is a placeholder and the colors are samples. D
 | ![Stacked bars with rule line](images/G21.png)<br>**G21** Stacked bars with rule line | ![Yearly columns with growth and split](images/G22.png)<br>**G22** Yearly columns with growth and split |
 | ![Mix bars with engagement panel](images/G23.png)<br>**G23** Mix bars with engagement panel |  |
 
-## Diagram (12)
+## Diagram (13)
 
 | | |
 |---|---|
@@ -84,6 +85,7 @@ Sketches only. Text in [brackets] is a placeholder and the colors are samples. D
 | ![Crisis case with recovery proof](images/D07.png)<br>**D07** Crisis case with recovery proof | ![Three-part framework](images/D08.png)<br>**D08** Three-part framework |
 | ![Filter funnel with must-haves](images/D09.png)<br>**D09** Filter funnel with must-haves | ![Decision gates flow](images/D10.png)<br>**D10** Decision gates flow |
 | ![Four themes around one core](images/D11.png)<br>**D11** Four themes around one core | ![Three group overlap with insights](images/D12.png)<br>**D12** Three group overlap with insights |
+| ![Project team structure](images/D13.png)<br>**D13** Project team structure |  |
 
 ## Process (11)
 

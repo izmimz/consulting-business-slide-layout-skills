@@ -2,6 +2,10 @@
 
 Do this first for any deck of 3 slides or more. Build slides only after the user agrees on the storyline.
 
+**These orders and shapes are inspiration, not a template.** Change, merge, skip or add parts to fit the reader, the deal and the facts. If your story works better another way, use it and say why.
+
+Always keep the honesty rules: never invent numbers, clients or results, and mark targets and assumptions.
+
 ## 1. Check the deck type
 This is for decks read without a speaker: answer first, or Situation, Complication, Resolution. A pitch or proposal to a client belongs to `client-pitch-slides`.
 
@@ -51,6 +55,38 @@ Then show the storyboard and ask the user to approve it. Offer the weakest point
 
 ## 6. Finish
 Write the executive summary last, from the final titles. Its numbers must match the slides exactly.
+
+## Deck shapes to start from
+**Fix a performance problem**
+1. Outline
+2. What happened, against last period or target
+3. Where it happened (month, channel, customer group)
+4. Possible causes, numbered, each with what still needs checking
+5. One action per cause, same numbers
+6. Limits (budget, scope) and the target
+7. Target and budget per period
+8. Detail per action
+9. Timeline
+10. One-page summary: action, budget, how we monitor, target
+11. Next steps, including the analysis still missing
+
+**Design a new strategy or business model**
+1. Executive summary
+2. Context, from wide to narrow (world, country, sector, company)
+3. The gap in how things work today
+4. How others solved it, then the success factors
+5. Options with pros and cons, then the recommendation
+6. How the model works: flow, roles, decision rules
+7. What is needed from others (approvals, support, people)
+8. Benefit and money: per stakeholder, revenue, cost, projection
+9. Roadmap by phase
+10. Appendix
+
+## Long decks
+- **Two layers:** a short version that stands alone, then the full document with the detail.
+- **Tracker:** repeat the agenda before each part, with the current part highlighted.
+- **One thread:** every action traces back to a cause, every cause to a fact.
+- State limits before the plan, and how results are monitored after it.
 
 ## Example
 Weak: "Market overview", "Our performance", "Options", "Plan" (topics, no argument).

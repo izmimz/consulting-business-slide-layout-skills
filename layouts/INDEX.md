@@ -12,7 +12,7 @@ To see them, open `examples/preview-<job>.html` in a browser.
 | C02 | Chapter divider | Start of a new chapter |
 | C03 | Split cover with picture | Opening slide of a proposal |
 
-## L = list (13)
+## L = list (16)
 
 | ID | Name | Use it when |
 |---|---|---|
@@ -29,6 +29,9 @@ To see them, open `examples/preview-<job>.html` in a browser.
 | L11 | Numbered actions with owners | 4-5 actions in order, each with an owner |
 | L12 | User quotes with photos | Show the problem in the words of 4 users |
 | L13 | Six icons with labels | Show 6 channels, tools or services at a glance |
+| L14 | Team profile cards | Introduce the 4 people who will do the work |
+| L15 | Portfolio of three cases | Show past work and real results, near the back of a pitch |
+| L16 | Team roles with client outputs | Show up to 9 roles, what each does for this client, what the client gets and when |
 
 ## N = numbers (6)
 
@@ -114,7 +117,7 @@ To see them, open `examples/preview-<job>.html` in a browser.
 | G22 | Yearly columns with growth and split | Two totals over 3 years, each split into two sources |
 | G23 | Mix bars with engagement panel | Who drives the value, and how deeply people use it |
 
-## D = diagram (12)
+## D = diagram (13)
 
 | ID | Name | Use it when |
 |---|---|---|
@@ -130,6 +133,7 @@ To see them, open `examples/preview-<job>.html` in a browser.
 | D10 | Decision gates flow | Show yes/no logic for sorting cases, narrowing gate by gate |
 | D11 | Four themes around one core | A strategy with 4 workstreams that feed one product or goal |
 | D12 | Three group overlap with insights | Show how much 3 customer groups or products overlap |
+| D13 | Project team structure | Who leads and who delivers each workstream |
 
 ## P = process (11)
 

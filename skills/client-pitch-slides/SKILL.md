@@ -10,3 +10,5 @@ For winning a client. Short titles are fine; the detail sits in the line under t
 1. `storyline.md`: preparation, deck order, live pitch and written proposal, pricing, checks. Show the slide list and get approval before building.
 2. `titles.md`: how to write the titles.
 3. Build the slides with the `slide-layouts` skill: its `guides/fill-slide.md`, `layouts/`, `RULES.md` and `CHECKLIST.md`.
+
+The storyline guide is inspiration, not fixed steps: adapt it to the deck. Keep the honesty rules (no invented facts).

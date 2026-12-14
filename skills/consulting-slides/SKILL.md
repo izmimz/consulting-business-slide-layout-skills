@@ -12,3 +12,5 @@ For decks a decision maker reads alone. Every content slide carries an action ti
 3. Build the slides with the `slide-layouts` skill: its `guides/fill-slide.md`, `layouts/`, `RULES.md` and `CHECKLIST.md`.
 
 Selling something to a client? Use `client-pitch-slides`.
+
+The storyline guide is inspiration, not fixed steps: adapt it to the deck. Keep the honesty rules (no invented facts).
