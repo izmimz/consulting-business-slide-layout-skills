@@ -89,7 +89,7 @@ Sketches only. Text in [brackets] is a placeholder and the colors are samples. D
 | ![Project team structure](images/D13.png)<br>**D13** Project team structure | ![Five points on an arc around one core](images/D14.png)<br>**D14** Five points on an arc around one core |
 | ![Five linked circles in a row](images/D15.png)<br>**D15** Five linked circles in a row | ![Three points around one core](images/D16.png)<br>**D16** Three points around one core |
 
-## Process (13)
+## Process (14)
 
 | | |
 |---|---|
@@ -99,7 +99,7 @@ Sketches only. Text in [brackets] is a placeholder and the colors are samples. D
 | ![Plan with what, goal, when, where](images/P07.png)<br>**P07** Plan with what, goal, when, where | ![Workstream opener](images/P08.png)<br>**P08** Workstream opener |
 | ![Pipeline for two channels](images/P09.png)<br>**P09** Pipeline for two channels | ![Gantt roadmap](images/P10.png)<br>**P10** Gantt roadmap |
 | ![Four week sprint with gates](images/P11.png)<br>**P11** Four week sprint with gates | ![Five steps up and down](images/P12.png)<br>**P12** Five steps up and down |
-| ![Ten steps in two rows](images/P13.png)<br>**P13** Ten steps in two rows |  |
+| ![Ten steps in two rows](images/P13.png)<br>**P13** Ten steps in two rows | ![Rising arrow roadmap with checklists](images/P14.png)<br>**P14** Rising arrow roadmap with checklists |
 
 ## Ending (3)
 

@@ -141,7 +141,7 @@ To see them, open `examples/preview-<job>.html` in a browser.
 | D15 | Five linked circles in a row | Five connected parts, read left to right |
 | D16 | Three points around one core | One central idea held up by three parts |
 
-## P = process (13)
+## P = process (14)
 
 | ID | Name | Use it when |
 |---|---|---|
@@ -158,6 +158,7 @@ To see them, open `examples/preview-<job>.html` in a browser.
 | P11 | Four week sprint with gates | First month plan with a finish test per week |
 | P12 | Five steps up and down | Five stages in order, with room for a short explanation each |
 | P13 | Ten steps in two rows | A long process of up to 10 steps that turns back on itself |
+| P14 | Rising arrow roadmap with checklists | Show growth in steps from internal work to expansion, with what to do in each step |
 
 ## E = ending (3)
 
