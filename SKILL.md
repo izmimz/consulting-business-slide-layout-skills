@@ -25,8 +25,9 @@ For presentation slides, 16:9 (1920 x 1080). Not for social carousels.
    - Working on an existing deck or template: take the colors and fonts from it.
    - New deck: use the user's brand colors. If there are none, ask.
    - Map by role: main dark, accent, soft background, text. Check that text is easy to read on every background.
-5. If no layout is close, design your own that follows `RULES.md`, and say so.
-6. Before showing the result, run `CHECKLIST.md`, including the fresh-eyes check.
+5. **Pictures in a layout are examples only.** Swap them for ones that fit the deck's topic and mood, or remove them (see `RULES.md` R16 to R18).
+6. If no layout is close, design your own that follows `RULES.md`, and say so.
+7. Before showing the result, run `CHECKLIST.md`, including the fresh-eyes check.
 
 ## Sources already studied
 The two sections below are for adding your own inspirations in `references/`. Those pictures stay private and are not uploaded.

@@ -29,3 +29,10 @@ Placeholder text in the preview is in [square brackets]. Follow `RULES.md`.
 
 ## If the text is too long
 Show 2 cases. Leave the slide out if there is no real case.
+
+## Pictures are examples (you can change or remove them)
+- Boxes: Work 1, Work 2, Work 3.
+- The picture in the preview is only a sample. Use it, swap it, or leave it out.
+- Choose a picture that fits this deck's topic, mood and colors. Prefer the user's own photos; else free stock photos (credit them in `images/stock/CREDITS.md`).
+- Keep the same box size and keep text easy to read: if the picture is busy, add a dark or light overlay behind the text.
+- No good picture? Fill the box with a brand color, or remove it and widen the text. See `RULES.md` R16 to R18.

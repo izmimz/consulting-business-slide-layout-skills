@@ -25,3 +25,8 @@ These rules always apply. The layouts are only inspiration: their positions and 
 - R13. No rainbow slides. Even if the brand has many colors, do not give each item a different hue. Also use position, numbers and labels, so shades are not the only way to tell items apart.
 - R14. Text must stay easy to read: dark text on light shades, white text on dark shades. Photos and logos may keep their own colors.
 - R15. No brand palette yet? Ask for it, or use one dark main color and one contrasting highlight.
+
+## Pictures
+- R16. Every picture in a layout is an example. The user may keep it, replace it, or remove it.
+- R17. Choose pictures that match the deck's topic, mood and colors (the AI assistant may change them as it sees fit). Prefer the user's own photos; else free stock photos with credit. Never use a picture you cannot show the right to use.
+- R18. Pictures never hurt reading: add an overlay behind text on busy photos, and if there is no good picture, use a brand color block or give the space to the text.
